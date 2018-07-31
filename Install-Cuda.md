@@ -1,4 +1,4 @@
-### pre-install
+### Pre-install
 
 [install doc](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 
@@ -7,14 +7,18 @@
 lspci | grep -i nvidia
 gcc --version
 sudo apt-get install linux-headers-$(uname -r)
+```
 
+### Install
+
+```bash
 sudo dpkg -i cuda-repo-<distro>_<version>_<architecture>.deb
 sudo apt-key add /var/cuda-repo-<version>/7fa2af80.pub
 sudo apt-get update
 sudo apt-get install cuda
 ```
 
-### Check CUDA
+### Check
 
 ```bash
 # cuda
