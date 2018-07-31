@@ -9,6 +9,14 @@ gcc --version
 sudo apt-get install linux-headers-$(uname -r)
 ```
 
+### Post
+
+```bash
+export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
+
+sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev
+```
+
 ### Install
 
 ```bash
