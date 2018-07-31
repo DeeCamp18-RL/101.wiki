@@ -12,7 +12,7 @@ bash Anaconda3-5.2.0-Linux-x86_64.sh
 # update h5py
 conda install -c anaconda h5py -y
 # update pip
-pip install --upgrade pip -y
+pip install --upgrade pip
 ```
 
 ### Tensorflow
