@@ -9,4 +9,5 @@ Reference:
 
 ```bash
 wget http://blzdistsc2-a.akamaihd.net/Linux/SC2.4.1.2.60604_2018_05_16.zip
+# password iagreetotheeula
 ```
