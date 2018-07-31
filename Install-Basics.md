@@ -4,6 +4,10 @@
 
 [Download](https://www.anaconda.com/download/)
 
+```bash
+wget https://repo.anaconda.com/archive/Anaconda3-5.2.0-Linux-x86_64.sh
+```
+
 ### Tensorflow
 
 [Documentation](https://www.tensorflow.org/install/install_linux?hl=zh-cn#installing_with_anaconda) |
