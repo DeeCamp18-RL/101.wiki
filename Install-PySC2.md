@@ -8,4 +8,13 @@ Reference:
 ```bash
 # password iagreetotheeula
 wget http://blzdistsc2-a.akamaihd.net/Linux/SC2.4.1.2.60604_2018_05_16.zip
+# maps
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season1.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season2.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season3_Updated.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season4.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2018Season1.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2018Season2_Updated.zip
+wget http://blzdistsc2-a.akamaihd.net/MapPacks/Melee.zip
+wget https://github.com/deepmind/pysc2/releases/download/v1.2/mini_games.zip
 ```
