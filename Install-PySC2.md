@@ -18,3 +18,5 @@ wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2018Season2_Updated.zip
 wget http://blzdistsc2-a.akamaihd.net/MapPacks/Melee.zip
 wget https://github.com/deepmind/pysc2/releases/download/v1.2/mini_games.zip
 ```
+
+### [PySC2 - StarCraft II Learning Environment](https://github.com/deepmind/pysc2)
