@@ -18,14 +18,14 @@ wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2018Season2_Updated.zip
 wget http://blzdistsc2-a.akamaihd.net/MapPacks/Melee.zip
 wget https://github.com/deepmind/pysc2/releases/download/v1.2/mini_games.zip
 # unzip maps
-unzip Ladder2017Season1.zip -d StarCraftII/Maps
-unzip Ladder2017Season2.zip -d StarCraftII/Maps
-unzip Ladder2017Season3_Updated.zip -d StarCraftII/Maps
-unzip Ladder2017Season4.zip -d StarCraftII/Maps
-unzip Ladder2018Season1.zip -d StarCraftII/Maps
-unzip Ladder2018Season2_Updated.zip -d StarCraftII/Maps
-unzip Melee.zip -d StarCraftII/Maps
-unzip mini_games.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2017Season1.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2017Season2.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2017Season3_Updated.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2017Season4.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2018Season1.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Ladder2018Season2_Updated.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula Melee.zip -d StarCraftII/Maps
+unzip -P iagreetotheeula mini_games.zip -d StarCraftII/Maps
 ```
 
 ### [PySC2 - StarCraft II Learning Environment](https://github.com/deepmind/pysc2)
