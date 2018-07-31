@@ -37,5 +37,5 @@ pip install pysc2
 ### [OpenAI Baselines](https://github.com/openai/baselines)
 
 ```bash
-sudo apt update && sudo apt-get install cmake libopenmpi-dev python3-dev zlib1g-dev
+sudo apt update && sudo apt-get install cmake libopenmpi-dev python3-dev zlib1g-dev -y
 ```
