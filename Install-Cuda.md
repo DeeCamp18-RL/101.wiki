@@ -13,3 +13,12 @@ sudo apt-key add /var/cuda-repo-<version>/7fa2af80.pub
 sudo apt-get update
 sudo apt-get install cuda
 ```
+
+### Check CUDA
+
+```bash
+# cuda
+nvcc -V
+# cudnn
+cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
+```
