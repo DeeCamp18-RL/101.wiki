@@ -31,11 +31,3 @@ pip install --ignore-installed --upgrade https://download.tensorflow.google.cn/l
 
 ### OpenAI Gym
 
-### Check CUDA
-
-```bash
-# cuda
-nvcc -V
-# cudnn
-cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
-```
