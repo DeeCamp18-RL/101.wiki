@@ -30,4 +30,8 @@ unzip -P iagreetotheeula mini_games.zip -d StarCraftII/Maps
 
 ### [PySC2 - StarCraft II Learning Environment](https://github.com/deepmind/pysc2)
 
+```bash
+pip install pysc2
+```
+
 ### [OpenAI Baselines](https://github.com/openai/baselines)
