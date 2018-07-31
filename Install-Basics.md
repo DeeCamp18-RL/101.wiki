@@ -18,3 +18,6 @@ conda create -n tensorflow pip python=3.6
 source activate tensorflow
 pip install --ignore-installed --upgrade tfBinaryURL
 ```
+
+### OpenAI Gym
+
