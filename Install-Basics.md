@@ -21,3 +21,9 @@ pip install --ignore-installed --upgrade tfBinaryURL
 
 ### OpenAI Gym
 
+### Check CUDA
+
+```bash
+nvcc -V
+
+```
