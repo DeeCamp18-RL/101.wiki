@@ -6,5 +6,5 @@
 # check cuda device
 lspci | grep -i nvidia
 
-sudo apt install gdebi
+sudo apt install gdebi -y
 ```
