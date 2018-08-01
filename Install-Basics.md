@@ -58,5 +58,12 @@ warnings.filterwarnings("ignore", message="numpy.dtype size changed")
 warnings.filterwarnings("ignore", message="numpy.ufunc size changed")
 ```
 
-## OpenAI Gym
+## [OpenAI Gym](https://github.com/openai/gym)
 
+minimal install
+
+```bash
+git clone git@github.com:openai/gym.git
+cd gym
+pip install -e .
+```
