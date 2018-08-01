@@ -35,5 +35,13 @@ If you want to remove tensorflow environment
 conda remove --name tensorflow --all
 ```
 
+To filter out some warning
+
+```python
+import warnings
+warnings.filterwarnings("ignore", message="numpy.dtype size changed")
+warnings.filterwarnings("ignore", message="numpy.ufunc size changed")
+```
+
 ### OpenAI Gym
 
