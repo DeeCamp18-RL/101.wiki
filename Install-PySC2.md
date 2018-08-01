@@ -51,3 +51,9 @@ git clone git@github.com:openai/gym.git
 cd gym
 pip install -e .
 ```
+
+### [pysc2 examples](https://github.com/chris-chris/pysc2-examples)
+
+```bash
+git clone https://github.com/chris-chris/pysc2-examples.git
+```
