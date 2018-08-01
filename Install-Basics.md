@@ -32,6 +32,7 @@ pip install --ignore-installed --upgrade https://download.tensorflow.google.cn/l
 [Check Tensorflow with GPU](http://www.tensorfly.cn/tfdoc/how_tos/using_gpu.html)
 
 ```
+import tensorflow as tf
 with tf.device('/gpu:2'):
   a = tf.constant([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], shape=[2, 3], name='a')
   b = tf.constant([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], shape=[3, 2], name='b')
