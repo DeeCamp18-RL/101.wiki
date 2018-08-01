@@ -1,6 +1,6 @@
 
 
-### Anaconda
+## Anaconda
 
 [Download](https://www.anaconda.com/download/)
 
@@ -15,7 +15,7 @@ conda install -c anaconda h5py -y
 pip install --upgrade pip
 ```
 
-### Tensorflow
+## Tensorflow
 
 [Documentation](https://www.tensorflow.org/install/install_linux?hl=zh-cn#installing_with_anaconda) |
 [TF Binary URL](https://www.tensorflow.org/install/install_linux?hl=zh-cn#the_url_of_the_tensorflow_python_package)
@@ -67,5 +67,5 @@ warnings.filterwarnings("ignore", message="numpy.dtype size changed")
 warnings.filterwarnings("ignore", message="numpy.ufunc size changed")
 ```
 
-### OpenAI Gym
+## OpenAI Gym
 
