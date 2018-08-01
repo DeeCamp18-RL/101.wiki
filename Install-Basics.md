@@ -29,5 +29,11 @@ pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorfl
 pip install --ignore-installed --upgrade https://download.tensorflow.google.cn/linux/cpu/tensorflow-1.9.0-cp36-cp36m-linux_x86_64.whl
 ```
 
+If you want to remove tensorflow environment
+
+```bash
+conda remove --name myenv --all
+```
+
 ### OpenAI Gym
 
