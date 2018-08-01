@@ -27,6 +27,9 @@ source activate tensorflow
 pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.9.0-cp36-cp36m-linux_x86_64.whl
 # cpu version
 pip install --ignore-installed --upgrade https://download.tensorflow.google.cn/linux/cpu/tensorflow-1.9.0-cp36-cp36m-linux_x86_64.whl
+# if there's warn on numpy when import tensorflow
+pip uninstall numpy
+conda install -c anaconda numpy
 ```
 
 [Check Tensorflow with GPU](http://www.tensorfly.cn/tfdoc/how_tos/using_gpu.html)
