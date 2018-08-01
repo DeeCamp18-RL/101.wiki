@@ -8,6 +8,8 @@ Reference:
 ```bash
 # password iagreetotheeula
 wget http://blzdistsc2-a.akamaihd.net/Linux/SC2.4.1.2.60604_2018_05_16.zip
+# unzip
+unzip -P iagreetotheeula SC2.4.1.2.60604_2018_05_16.zip
 # download maps
 wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season1.zip
 wget http://blzdistsc2-a.akamaihd.net/MapPacks/Ladder2017Season2.zip
