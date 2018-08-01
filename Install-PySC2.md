@@ -43,3 +43,11 @@ pip install git+https://github.com/openai/baselines
 
 sudo apt update && sudo apt-get install cmake libopenmpi-dev python3-dev zlib1g-dev -y
 ```
+
+### [OpenAI Gym](https://github.com/openai/gym)
+
+```bash
+git clone git@github.com:openai/gym.git
+cd gym
+pip install -e .
+```
