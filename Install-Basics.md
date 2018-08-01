@@ -32,7 +32,7 @@ pip install --ignore-installed --upgrade https://download.tensorflow.google.cn/l
 If you want to remove tensorflow environment
 
 ```bash
-conda remove --name myenv --all
+conda remove --name tensorflow --all
 ```
 
 ### OpenAI Gym
